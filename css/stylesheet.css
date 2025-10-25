@@ -1,0 +1,294 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Meow+Script&family=Nunito:ital,wght@0,900;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: auto;
+    padding: auto;
+    box-sizing: border-box;
+}
+
+
+.container{
+    /* border: 2px solid white; */
+}
+header{
+    max-width: 100%;
+    height: 75px;
+    background-color:  #523B29;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+.nav-link:hover{
+    color:#B7915D !important;
+    
+}
+
+section{
+    max-width: 100%;
+    height: 500px;
+    /* background-color: #523B29; */
+    background-image: url("../view-tool-used-coffee-press.jpg");
+background-repeat:no-repeat ;
+background-size: cover;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.bc{
+    max-width: 600px;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.516);
+}
+
+button{
+    width: 120px;
+    height: 50px;
+    background-color: #B7915D;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.on:hover{
+    background-color: transparent;
+    border: 1px solid #B7915D;
+    color: #B7915D;
+
+}
+
+.vm{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.vm:hover{
+    background-color: #B7915D;
+    border: none;
+}
+
+
+section h6{
+    font-size: 39px;
+    font-family: "Meow Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+section h1{
+    /* font-family: "Josefin Sans", Arial, sans-serif; */
+    /* line-height: 50px; */
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+section p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+.aside{
+        max-width: 100%;
+        background-color: black;
+    color: white;
+    display: flex;
+}
+
+.aside i{
+    color: #B7915D;
+    margin-right: 8px;
+
+}
+.aside h6{
+    text-align: center;
+}
+
+.aside , main p{
+    text-align: center;
+font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
+}
+
+
+.box{
+    max-width: 100%;
+    background-color: black;
+}
+
+.bs{
+    /* width: 650px; */
+    height: 500px;
+    /* background-color: #B7915D; */
+    background-image: url(../Screenshot\ 2025-10-24\ 144237.png);
+background-size: cover;
+background-repeat:no-repeat; 
+
+}
+
+.ct{
+    height: 500px;
+}
+
+.content{
+    /* max-width: 480px; */
+    height: 400px;
+    padding: 10px;
+    background-color:rgba(3, 0, 0, 0.562);
+    margin-left: -90px;
+
+}
+
+
+.content  h5{
+     font-size: 50px;
+    font-family: "Meow Script", cursive;
+    font-weight: 500;
+    font-style: normal;
+    color: #B7915D;
+    margin-bottom: 0px;
+}
+
+.content h2{
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: #fff;
+    margin-top: -32px;
+}
+
+.content p{
+    font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: white;
+}
+
+main{
+    max-width: 100%;
+    /* height: 260px; */
+    background-color: #B7915D;
+    
+}
+
+main i{
+    font-size: 40px;
+    margin-bottom: 17px;
+
+}
+
+.box2{
+    max-width: 100%;
+    /* height: 400px; */
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+
+.box2 h5{
+    font-size: 50px;
+    font-family: "Meow Script", cursive;
+    font-weight: 500;
+    font-style: normal;
+    color: #B7915D;
+    margin-bottom: 0px;
+    
+}
+
+
+.box2 h2{
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: #fff;
+    margin-top: -32px;
+}
+
+.box2 p{
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+}
+
+
+
+
+.heading{
+    /* width: 550px;
+    height: 400px; */
+    /* background-color: #71c215; */
+    float: left;
+    padding: 30px;
+    
+    
+}
+.pic{
+     width: 550px;
+    height: 400px;
+ background-image: url("../cofee mug.jpg");
+    float: right;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+} 
+
+.fiximg{
+    max-width: 100%;
+    /* height: 400px; */
+    background-image: url(https://thumbs.dreamstime.com/b/charming-cozy-cafe-steaming-coffee-artisan-pastries-warm-atmosphere-inviting-cup-sits-prominently-wooden-329320492.jpg);
+     /* position: fixed; */
+     background-size: cover;
+     text-align: center;
+
+}
+.op{
+    max-width: 100%;
+    /* height: 400px; */
+    background-color: rgba(0, 0, 0, 0.333);
+    z-index: ;
+}
+
+.fiximg i{
+    font-size: 30px;
+    color: #B7915D;  
+}
+
+.bk{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #B7915D;
+   box-sizing: border-box;
+   padding: 11px 10px;
+   transition: all 0.3s ease;
+}
+
+.fiximg .bk:hover i{
+    color: black;
+        transform: rotate(45deg); 
+
+}
+.fiximg .bk:hover{
+    background-color: #B7915D;
+transform: rotate(-45deg);
+    /* transform-origin: ; */
+}
+
+
