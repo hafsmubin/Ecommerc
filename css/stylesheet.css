@@ -232,8 +232,8 @@ main i{
 
 
 .heading{
-    /* width: 550px;
-    height: 400px; */
+    /* width: 550px; */
+    /* height: 400px; */
     /* background-color: #71c215; */
     float: left;
     padding: 30px;
@@ -250,13 +250,17 @@ main i{
    
 } 
 
-.fiximg{
+.backgroung{
     max-width: 100%;
-    /* height: 400px; */
+
+}
+.fiximg{
+
     background-image: url(https://thumbs.dreamstime.com/b/charming-cozy-cafe-steaming-coffee-artisan-pastries-warm-atmosphere-inviting-cup-sits-prominently-wooden-329320492.jpg);
      /* position: fixed; */
      background-size: cover;
      text-align: center;
+    
 
 }
 .op{
@@ -267,28 +271,99 @@ main i{
 }
 
 .fiximg i{
-    font-size: 30px;
-    color: #B7915D;  
-}
+    font-size: 25px;
+    color: #B7915D; 
+    position: relative;
+    z-index: 2;
 
-.bk{
-    width: 50px;
-    height: 50px;
-    border: 1px solid #B7915D;
-   box-sizing: border-box;
-   padding: 11px 10px;
-   transition: all 0.3s ease;
-}
-
-.fiximg .bk:hover i{
-    color: black;
-        transform: rotate(45deg); 
 
 }
-.fiximg .bk:hover{
+
+.fiximg i::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 49px;
+    width: 48px;
+    margin-left: -5px;
+margin-top: -10px;
+    border: 1px solid #c49b63;
+
+}
+
+.fiximg i:hover::after{
     background-color: #B7915D;
 transform: rotate(-45deg);
-    /* transform-origin: ; */
+
+    
+}
+
+.fiximg i:hover{ 
+    color: black;
+    z-index: 3;
+
+
+}
+ 
+
+      /* cards */
+
+.cards{
+    max-width: 100%;
+    background-color: black;
+    color: white;
+    
+}
+
+.cards h5{
+    font-size: 50px;
+    font-family: "Meow Script", cursive;
+    font-weight: 500;
+    font-style: normal;
+    color: #B7915D;
+    margin-bottom: 0px;
+    
 }
 
 
+.cards h2{
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: #fff;
+    margin-top: -32px;
+}
+
+.cards p{
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+}
+
+.cards a{
+    margin-left: 70px;
+
+}
+
+ /* footer  start */
+ 
+footer{
+    max-width: 100%;
+    background-color: black;
+    color: white;
+    padding: 90px;
+ }
+
+
+
+footer p{
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+}
